@@ -4,3 +4,5 @@ Welcome to the robotica-de-servicio wiki!
 
 A continuación habrá un enlace a la bitácora de cada página
 
+* [Localized Vacuum Cleaner](https://github.com/jlozanot2021/robotica-de-servicio/wiki/Localized-Vacuum-Cleaner)
+
