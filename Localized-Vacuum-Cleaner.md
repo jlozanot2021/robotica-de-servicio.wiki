@@ -25,5 +25,10 @@ i = 5.5666 - 0.00909*12.5 - 0.00909*25*y
 ```
 de la misma manera para sacar la 'y' de gazebo. Con todo esto tenemos la relacion entre el mapa nuevo y el mundo de gazebo.
 
+Para rellenar la array decidi hacer que si en el mapa habia una casilla con 0, las 24 vecinas tambien tendrian 0 y estas 21 x 25 formarian una celda en el mapa final
+
 ##### Problemas:
-El primer problema ha sido elegir un numeor para las celdillas. Primero elegí que el mapa fuese de 41x41 pero se quedaba muy achatado, asi que cambie a un 49x41. Tambien, los calculos anteriores no son perfectos, así que esto probando diferentes valores para la configuración perfecta
+El primer problema ha sido elegir un numeor para las celdillas. Primero elegí que el mapa fuese de 41x41 pero se quedaba muy achatado, asi que cambie a un 49x41. Tambien, los calculos anteriores no son perfectos, así que esto probando diferentes valores para la configuración perfecta.
+
+##### Cambios:
+Para verificar si todo estaba correcto fui moviendo el robot y comprobando si tras hacer un world2map y un map2world daban valores similares. Esto no sucedia asi que me toco cambiar diversas cosas haciendo que el mapa sea de 51 x 51 y que cada celda de mi mapa final sea 20 x 20 celdillas del primer mapa. Por tanto todos los valores de antes no son precisos.
