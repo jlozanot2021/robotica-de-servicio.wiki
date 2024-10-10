@@ -37,4 +37,8 @@ Al final, las casillas fueron de 16x16 para que pudiese limpiar bien la aspirado
 
 ### Fase de planificación
 
-Esta fase es la mas sencilla ya que he usado el algoritmo de BSA 
+Esta fase es la mas sencilla ya que he usado el algoritmo de BSA de tal manera que mi robot comienza yendo al Oeste (en el caso de que esto sea posible) y continua hasta que encuentre un obstáculo o una casilla por la que ya ha pasado. DEspues del Oeste mirará si puede ir hacía el Norte y hará lo mismo que lo dicho anteriormente, a continuación, mirará el Este y hara igual y por último el Sur. Mientras va realizando estos desplazamientos, se va marcando en el mapa los vecinos como puntos de retorno por si entra en una zona crítica. En el caso de que entre en una zona crítica, buscará el punto de retorno mas cercano e irá a él.
+
+##### Problemas:
+
+En esta fase el único problema ha sido el hacer las espirales de manera correcta, pero ha sido sencillo al añadir whiles.
