@@ -67,11 +67,7 @@ El problema viene cuando si hay obtaculo. Aqui tras mucho pensarlo me quede con 
 Una vez llega a el punto de retorno , continua haciendo el BSA de manera normal
 
 
-<video width="640" height="360" controls>
-  <source src="https://github.com/jlozanot2021/robotica-de-servicio/tree/main/media/videofinal.mp4" type="video/mp4">
-  Tu navegador no soporta el elemento de video.
-</video>
-
+[Ver video](https://github.com/jlozanot2021/robotica-de-servicio/tree/main/media/videofinal.mp4)
 
 
 ##### Problemas: 
