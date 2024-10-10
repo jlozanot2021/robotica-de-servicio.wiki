@@ -67,7 +67,7 @@ El problema viene cuando si hay obtaculo. Aqui tras mucho pensarlo me quede con 
 Una vez llega a el punto de retorno , continua haciendo el BSA de manera normal
 
 
-[Ver video](https://github.com/jlozanot2021/robotica-de-servicio/tree/main/media/videofinal.mp4)
+[![Video](https://www.4webs.es/blog/wp-content/uploads/2017/12/video-marketing-para-ecommerce.jpg)](https://github.com/jlozanot2021/robotica-de-servicio/tree/main/media/videofinal.mp4)
 
 
 ##### Problemas: 
