@@ -39,7 +39,12 @@ Al final, las casillas fueron de 16x16 para que pudiese limpiar bien la aspirado
 
 Esta fase es la mas sencilla ya que he usado el algoritmo de BSA de tal manera que mi robot comienza yendo al Oeste (en el caso de que esto sea posible) y continua hasta que encuentre un obstáculo o una casilla por la que ya ha pasado. DEspues del Oeste mirará si puede ir hacía el Norte y hará lo mismo que lo dicho anteriormente, a continuación, mirará el Este y hara igual y por último el Sur. Mientras va realizando estos desplazamientos, se va marcando en el mapa los vecinos como puntos de retorno por si entra en una zona crítica. En el caso de que entre en una zona crítica, buscará el punto de retorno mas cercano e irá a él.
 
-[Ver video](https://github.com/jlozanot2021/robotica-de-servicio/tree/main/media/algoritmo.mp4)
+
+https://github.com/user-attachments/assets/547573bb-156f-484a-8282-6146d0a47d48
+
+
+https://github.com/user-attachments/assets/3c313d8f-51a2-48e7-888b-d932885fd198
+
 
 ##### Problemas:
 
@@ -66,9 +71,7 @@ En el caso de no haber obstaculo, simplemente sigue la linea recta hasta su dest
 El problema viene cuando si hay obtaculo. Aqui tras mucho pensarlo me quede con el algoritmo de descenso de gradiente para encontrar la mejor ruta y como los obtaculos ya estaban agrandados, no me resultó complejo conseguirlo.
 Una vez llega a el punto de retorno , continua haciendo el BSA de manera normal
 
-
-[Ver video](https://github.com/jlozanot2021/robotica-de-servicio/tree/main/media/videofinal.mp4)
-
+https://github.com/user-attachments/assets/3c313d8f-51a2-48e7-888b-d932885fd198
 
 ##### Problemas: 
 
