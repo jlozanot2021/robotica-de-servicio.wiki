@@ -11,7 +11,7 @@ En primero lugar hay que crear el mapa sobre el que bamos a navegar. Para sacar 
 * [996,48] = 5.13, 5.556, 3.14 (estaba mirando hacia el sur del mapa) 
 
 con esto saque que en el mapa 'y' crece hacia el este del mapa y 'x' crece hacia el sur. En cuanto al mundo de gazebo, 'x' crece hacia el oeste e 'y' hacia el sur.
-con esto sacamos una relación.
+con esto sacamos una relación.https://github.com/jlozanot2021/robotica-de-servicio/wiki/Localized-Vacuum-Cleaner/_edit
 ```
 (2.03-5.13)/(389-48) = -0.009 
 ```
@@ -31,4 +31,10 @@ Para rellenar la array decidi hacer que si en el mapa habia una casilla con 0, l
 El primer problema ha sido elegir un numeor para las celdillas. Primero elegí que el mapa fuese de 41x41 pero se quedaba muy achatado, asi que cambie a un 49x41. Tambien, los calculos anteriores no son perfectos, así que esto probando diferentes valores para la configuración perfecta.
 
 ##### Cambios:
-Para verificar si todo estaba correcto fui moviendo el robot y comprobando si tras hacer un world2map y un map2world daban valores similares. Esto no sucedia asi que me toco cambiar diversas cosas haciendo que el mapa sea de 51 x 51 y que cada celda de mi mapa final sea 20 x 20 celdillas del primer mapa. Por tanto todos los valores de antes no son precisos.
+Para verificar si todo estaba correcto fui moviendo el robot y comprobando si tras hacer un world2map y un map2world daban valores similares. Esto no sucedia, asi que probe con diferentes estrategias hasta que decidí agregar más puntos. Ademas de agregar más puntos, lo que hice fue añadirles ununos cuantos pixeles ya que el pixel de la esquina no correspondia exactamente con las coordenadas que me daba gazebo. Asi que usano las formulas de antes de la misma manera, generé un nuevo world2map y un map2world los cuales funcionaban como yo quería.
+Al final, las casillas fueron de 16x16 para que pudiese limpiar bien la aspiradora y ademas de esto hice un erode para evitar que el robot se metiese en lugares que luego le costaría salir.
+
+
+### Fase de planificación
+
+Esta fase es la mas sencilla ya que he usado el algoritmo de BSA 
