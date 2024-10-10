@@ -11,7 +11,7 @@ En primero lugar hay que crear el mapa sobre el que bamos a navegar. Para sacar 
 * [996,48] = 5.13, 5.556, 3.14 (estaba mirando hacia el sur del mapa) 
 
 con esto saque que en el mapa 'y' crece hacia el este del mapa y 'x' crece hacia el sur. En cuanto al mundo de gazebo, 'x' crece hacia el oeste e 'y' hacia el sur.
-con esto sacamos una relación.https://github.com/jlozanot2021/robotica-de-servicio/wiki/Localized-Vacuum-Cleaner/_edit
+con esto sacamos una relación.
 ```
 (2.03-5.13)/(389-48) = -0.009 
 ```
