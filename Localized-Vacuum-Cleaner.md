@@ -31,8 +31,8 @@ Para rellenar la array decidi hacer que si en el mapa habia una casilla con 0, l
 El primer problema ha sido elegir un numeor para las celdillas. Primero elegí que el mapa fuese de 41x41 pero se quedaba muy achatado, asi que cambie a un 49x41. Tambien, los calculos anteriores no son perfectos, así que esto probando diferentes valores para la configuración perfecta.
 
 ##### Cambios:
-Para verificar si todo estaba correcto fui moviendo el robot y comprobando si tras hacer un world2map y un map2world daban valores similares. Esto no sucedia, asi que probe con diferentes estrategias hasta que decidí agregar más puntos. Ademas de agregar más puntos, lo que hice fue añadirles ununos cuantos pixeles ya que el pixel de la esquina no correspondia exactamente con las coordenadas que me daba gazebo. Asi que usano las formulas de antes de la misma manera, generé un nuevo world2map y un map2world los cuales funcionaban como yo quería.
-Al final, las casillas fueron de 16x16 para que pudiese limpiar bien la aspiradora y ademas de esto hice un erode para evitar que el robot se metiese en lugares que luego le costaría salir.
+Para verificar si todo estaba correcto fui moviendo el robot y comprobando si tras hacer un world2map y un map2world daban valores similares. Esto no sucedia, asi que probe con diferentes estrategias hasta que decidí agregar más puntos. Ademas de agregar más puntos, lo que hice fue añadirles unos cuantos pixeles ya que el pixel de la esquina no correspondia exactamente con las coordenadas que me daba gazebo. Asi que usando las formulas de antes de la misma manera, generé un nuevo world2map y un map2world los cuales funcionaban como yo quería.
+Al final, las casillas fueron de 16x16 para que pudiese limpiar bien la aspiradora y ademas de esto hice un erode para evitar que el robot se metiese en lugares que luego le costaría salir o se chocase con los objetos (este problema lo tuve en la parte de locomoción).
 
 
 ### Fase de planificación
@@ -42,3 +42,28 @@ Esta fase es la mas sencilla ya que he usado el algoritmo de BSA de tal manera q
 ##### Problemas:
 
 En esta fase el único problema ha sido el hacer las espirales de manera correcta, pero ha sido sencillo al añadir whiles.
+
+### Fase de Locomoción
+
+En esta fase la intención era llegar a las casillas indicadas por el algoritmo anterior. Cabe recalcar que la casilla que se mete en la función move() para ir a ella, es la última casilla a la que se puede ir antes de encontrar un obstáculo o una casilla ya visitada.
+
+En move en primer lugar lo que hago es sacar la casilla en la que me encuentro segun el world2map y las coordenadas de gazebo. A partir de ahí, saco la posición del centro de la casilla a la que quiero ir, con map2world, y sumandole una cierta cantidad para que sea el centro. Con las siguientes lineas de código saco el ángulo que debe tener el robot para ir a la casilla y espero a que llegue a este ángulo (si esta mas lejos gira más rápido y si esta cerca del angulo más lento para ser más preciso).
+
+```
+        alpha = math.atan2(dy, dx)
+
+        error_angulo = alpha - yaw_actual
+        error_angulo = (error_angulo + math.pi) % (2 * math.pi) - math.pi
+```
+
+Una vez obtenido el angulo, solo queda darle velocidad lineal al robot hasta que llegue al rango que he marcado para que pare. Durante esto también se esta reconfigurando el ámgulo ya que a veces se desvia un poco.
+
+Otro caso de locomoción es cuando quiere ir a un punto de retorno y aqui hay dos opciones al trazar una linea recta entre el robot y el objetivo: si hay obstaculo o si no.
+
+En el caso de no haber obstaculo, simplemente sigue la linea recta hasta su destino con la función move de antes. 
+El problema viene cuando si hay obtaculo. Aqui tras mucho pensarlo me quede con el algoritmo de descenso de gradiente para encontrar la mejor ruta y como los obtaculos ya estaban agrandados, no me resultó complejo conseguirlo.
+Una vez llega a el punto de retorno , continua haciendo el BSA de manera normal
+
+##### Problemas: 
+
+EL primero problema que tuve fue con el move ya que no me giraba el angulo que yo queria hasta que agregé la linea de código que he puesto anteriormente. Otro problema fue el tema del rango de error que ponerle tanto a la posicón como al del angulo del robot, ya que en algunos casos no se quedaba cerca de la posición deseada y en otros comenzaba a hacer espirales. Tuve también el problema de chocarse con los obstaculos que solucione con un erode y por último el descenso por gradiente me costó conseguilo aunque con mucha prueba y error lo logré.
