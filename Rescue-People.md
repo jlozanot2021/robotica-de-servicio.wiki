@@ -31,5 +31,14 @@ En este estado se busca cualquier cosa que no sea agua. La busqueda se realiza h
 
 Este estado solo sirve para descender a una altura de 2 metros y asi detectar las caras con más facilidad y que la posición que envie sea más exacta que con cualquier otro valor testeado. En el caso de que durante este estado pase el tiempo asignado a la batería, el robot volverá al barco inicial.
 
-#### 
+#### SEARCH_4_PEOPLE
 
+Este estado es el que busca a las personas. En primer lugar realiza el cuadrado de manera que cada vez que lo acaba aumenta un metro. Mientras se va moviendo a su siguiente posición, busca en primer lugar algo que no sea augua y si lo encuentra, busca la cara. En el caso de que la encuentre se publica su posición en utm. Este estado se realiza hasta que se acabe la batería, lo que haria que fuese a la base.
+
+#### GO_2_LAND
+
+Este estado solo busca llegar al barco para aterrizar. Lo hace de manera controlada y lo más exacto posible.
+
+#### RECHARGING
+
+Este estado es ficticio ya que no racarga nada, pero he añadido que muestre las posiciones de las personas encontradas y fotos de cada una.
