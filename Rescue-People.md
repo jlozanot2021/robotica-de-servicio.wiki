@@ -48,4 +48,4 @@ Este estado es ficticio ya que no racarga nada, pero he añadido que muestre las
 
 https://github.com/user-attachments/assets/19837a08-8bcc-4062-9b39-09b1b32a1b4e
 
-(Esta a velocidad x4)
+(Esta a velocidad x4 y con bateria del dron de 6 min para no hacerlo muy largo y que se vea que lo hace)
