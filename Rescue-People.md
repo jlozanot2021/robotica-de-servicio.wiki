@@ -42,3 +42,10 @@ Este estado solo busca llegar al barco para aterrizar. Lo hace de manera control
 #### RECHARGING
 
 Este estado es ficticio ya que no racarga nada, pero he añadido que muestre las posiciones de las personas encontradas y fotos de cada una.
+
+### Video
+
+
+https://github.com/user-attachments/assets/19837a08-8bcc-4062-9b39-09b1b32a1b4e
+
+(Esta a velocidad x4)
