@@ -11,7 +11,7 @@ Trás entender como funcionaba en primer lugar decidí hacer la busqueda en espi
 
 ### Segundo intento
 
-En el segundo intento, despues de haber cambiado la forma de la exploración, empecé a intentar buscar caras. Para ello, mi primera decision fue eliminar el agua ya que en algunos momentos me detectaban cosas que no eran. Además de esto, hice que en el momento que detectase algo que no es agua, girase la imagen en unos determinados ángulos ya que solo me detectaba a Obama y mis compañeros me dijeron que intentase esto. Tras conseguir detectar las caras intente mezclar esto con el move de la practica anterior, lo que generó un codigo muy difícil ya que buscaba caras mientras giraba y mientras se movia hacía delante. Agrege que solo printease la ubicación si la persona se encontraba fuera de un radio que probé con diferentes valores y me quede con uno de 4m. Me hubiese gustado hacer que,una vez detectada la cara, se posase encima de ella, pero tuve demasiados problemas para implementarlo .Después de esto, intenté que, una vez detectase una cara, comenzase de nuevo la espiral ecima de ella, el problema de esto es que si por algun motivo una persona se encontraba en el otro lado que las demás personas le costaría mucho detectarle. Además de todos estos problemas, se sumaba que solo podía usar contro en posición para descender, por lo que decidí cambiar bastante el código y comenzar la tercera versión.
+En el segundo intento, despues de haber cambiado la forma de la exploración, empecé a intentar buscar caras. Para ello, mi primera decision fue eliminar el agua ya que en algunos momentos me detectaban cosas que no eran. Además de esto, hice que en el momento que detectase algo que no es agua, girase la imagen en unos determinados ángulos ya que solo me detectaba a Obama y mis compañeros me dijeron que intentase esto. Tras conseguir detectar las caras intente mezclar esto con el move de la practica anterior, lo que generó un codigo muy difícil ya que buscaba caras mientras giraba y mientras se movia hacía delante. Agrege que solo printease la ubicación si la persona se encontraba fuera de un radio que probé con diferentes valores y me quede con uno de 5m. Me hubiese gustado hacer que,una vez detectada la cara, se posase encima de ella, pero tuve demasiados problemas para implementarlo .Después de esto, intenté que, una vez detectase una cara, comenzase de nuevo la espiral ecima de ella, el problema de esto es que si por algun motivo una persona se encontraba en el otro lado que las demás personas le costaría mucho detectarle. Además de todos estos problemas, se sumaba que solo podía usar contro en posición para descender, por lo que decidí cambiar bastante el código y comenzar la tercera versión.
 
 ### Tercer intento y último
 
@@ -49,3 +49,8 @@ Este estado es ficticio ya que no racarga nada, pero he añadido que muestre las
 https://github.com/user-attachments/assets/19837a08-8bcc-4062-9b39-09b1b32a1b4e
 
 (Esta a velocidad x4 y con bateria del dron de 6 min para no hacerlo muy largo y que se vea que lo hace)
+
+
+Asi detecte el rengo de colores del agua
+
+![Captura desde 2024-10-20 13-31-02](https://github.com/user-attachments/assets/c6988c59-3190-4673-9f6e-486b8214a633)
