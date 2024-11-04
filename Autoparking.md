@@ -32,4 +32,4 @@ Con las coordenadas conseguidas, he usado la función polyfit para generar una r
           HAL.setW(0)
 ```
 
-### 
+### Encontrar hueco
