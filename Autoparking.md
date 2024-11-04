@@ -33,3 +33,18 @@ Con las coordenadas conseguidas, he usado la función polyfit para generar una r
 ```
 
 ### Encontrar hueco
+
+Para encontrar hueco lo que hice fue calcular entre que ángulos no debería haber nada y si no encontraba nada en estas medidas del laser significaría que ahí puede entrar. Par ello he usado la arcotangente de largo de coche / (ancho de coche + distancia + un margen de seguridad). En el margen de seguridad he puesto 0.6 ya que normalmente no se posiciona exactamente a 1 metro si no a 1.2 mas o menos y los otros 0.4 son para dar un margen extra donde puede entrar el coche.
+
+
+### Adelantarse
+
+Este caso hace que el coche se adelante hasta que se encuentre con uno de estos tres casos:
+
+**Caso de coche de delante**: Este caso se actica cuando en el sensor trasero, en el angulo 158, encuentre un valor menor a un valor determinado. Esto quiere decir que tiene un vehículo a la derecha a una determinada posición.
+
+**Caso de coche trasero**: Este caso se activa cuando el sensor trasero detecte un valor que se encuentra a más de el doble del largo del coche, lo que significa que puede entrar, y como máximo a ese valor más 0.5 (para no detectar otros vehiculos).
+
+**Caso especial**: Este caso esta pensado mayormente para cuando tiene que ajustar el aparcamiento y lo que hace es activarse cuando se encuentra un obstaculo en el laser delantero a menos de 0.75, para no chocarse con él.
+
+###  
