@@ -93,7 +93,6 @@ https://github.com/user-attachments/assets/bc4f7621-fba0-40be-bd09-46d59bc54526
 ##### Otro mapa
 
 
-https://github.com/user-attachments/assets/7f88aeed-ffda-4b60-99d8-bb0195767edd
-
+https://github.com/user-attachments/assets/642b7dfc-3894-4bf1-9ca0-5032caf49a58
 
 
