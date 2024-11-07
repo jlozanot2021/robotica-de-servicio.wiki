@@ -62,3 +62,38 @@ La función de este estado es retroceder en el sentido contrario angular al ante
 ### Aparcado
 
 Una vez paralelo a la calle, con un coche delante o detrás (ya que no contemplamos el caso sin coches) y sin obstáculos al este del coche, el programa finaliza.
+
+### Videos
+
+Están a x4
+
+##### Caso estandar
+
+https://github.com/user-attachments/assets/ce9eea54-e66e-4031-b939-507a06bc28fc
+
+
+##### Caso estandar más dificil
+
+
+https://github.com/user-attachments/assets/d38c2e84-d0eb-4802-b54b-996b9eeaa2db
+
+
+##### Caso sin coches delante
+
+
+https://github.com/user-attachments/assets/0054ecd0-bdb1-4aab-8f4f-dbd5bf90642b
+
+
+##### Caso sin coches atrás 
+
+
+https://github.com/user-attachments/assets/bc4f7621-fba0-40be-bd09-46d59bc54526
+
+
+##### Otro mapa
+
+
+https://github.com/user-attachments/assets/7f88aeed-ffda-4b60-99d8-bb0195767edd
+
+
+
